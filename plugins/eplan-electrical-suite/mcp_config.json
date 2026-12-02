@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "eplan-electrical-mcp": {
+      "command": "python",
+      "args": [
+        "scripts/eplan_mcp_server.py"
+      ],
+      "env": {
+        "EPLAN_WORKER_URL": "http://127.0.0.1:5095"
+      }
+    },
+    "eplan-electrical-remote": {
+      "url": "http://127.0.0.1:5095/mcp",
+      "disabled": true
+    }
+  }
+}

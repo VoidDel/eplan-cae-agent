@@ -1,0 +1,35 @@
+# Build & runtime outputs
+[Bb]in/
+[Oo]bj/
+dist/
+publish/
+output/
+work_jobs/
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# EPLAN binary project locks & large database caches (keep generated scripts, AML, CSV, JSON!)
+*.edb/
+*.elk
+*.zw1
+*.zw9
+*.lck
+
+# Proprietary EPLAN binaries (never commit commercial DLLs)
+Eplan.EplApi*.dll
+
+# OS temp
+.DS_Store
+Thumbs.db
+~$*

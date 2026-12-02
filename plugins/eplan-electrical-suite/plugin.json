@@ -1,0 +1,20 @@
+{
+  "name": "eplan-electrical-suite",
+  "displayName": "EPLAN Electric P8 智能电气 CAE 套件",
+  "version": "1.0.0",
+  "description": "面向非标自动化单机与产线的 EPLAN Electric P8 (2022–2026) 智能电气工程套件：支持 IEC 60364 负载电流与导线/断路器自动选型、免 EADN 签名的 W3u.exe 无头自动出图、BOM/端子表/线号表导出，以及与西门子 TIA Portal V21.1 (AutomationML) 和 SolidWorks 电柜的机电软全链路协同。",
+  "author": {
+    "name": "xiafeng",
+    "url": "https://github.com/VoidDel/eplan-cae-agent"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VoidDel/eplan-cae-agent.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "设计双轴伺服压装工位的 EPLAN 电气方案：核算总功率与 24V 电源容量、选型空开线径、生成自动出图脚本与采购 BOM，并同步导出 TIA V21.1 硬件组态",
+    "查询元器件库中施耐德断路器、西门子 V90 / 汇川 SV660N 伺服、明纬 24V 电源及皮尔磁安全继电器的准确型号",
+    "将现有的西门子博途 V21.1 项目规格逆向转换为带自动端子排和线号分配的 EPLAN 电气工程配置"
+  ]
+}

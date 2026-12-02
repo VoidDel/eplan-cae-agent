@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="eplanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+    <linearGradient id="boltGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Electrical Cabinet / Schematic Card with ~11% margin -->
+  <rect x="14" y="14" width="100" height="100" rx="16" fill="url(#eplanBg)" stroke="#FCA5A5" stroke-width="2.5"/>
+  <!-- Schematic Busbar & Breaker Symbol -->
+  <line x1="28" y1="32" x2="100" y2="32" stroke="#FEF2F2" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="42" y1="32" x2="42" y2="48" stroke="#FEF2F2" stroke-width="3" stroke-linecap="round"/>
+  <!-- Open Contactor / Breaker Switch Blade -->
+  <line x1="42" y1="72" x2="31" y2="50" stroke="#FDE047" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="42" cy="48" r="3" fill="#FEF2F2"/>
+  <circle cx="42" cy="72" r="3" fill="#FEF2F2"/>
+  <line x1="42" y1="72" x2="42" y2="96" stroke="#FEF2F2" stroke-width="3" stroke-linecap="round"/>
+  <!-- High-Voltage Lightning / Power Node -->
+  <polygon points="82,42 64,68 77,68 71,94 95,63 81,63" fill="url(#boltGrad)" stroke="#FFFBEB" stroke-width="1.2" stroke-linejoin="round"/>
+  <!-- Terminal Strip Dots -->
+  <rect x="28" y="94" width="28" height="8" rx="2" fill="#450A0A" stroke="#FCA5A5" stroke-width="1.2"/>
+</svg>
